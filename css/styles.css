@@ -58,6 +58,7 @@ body.light-theme {
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -280,6 +281,7 @@ details[open] summary svg {
 .section {
   padding: 8rem 2rem 5rem 2rem;
   position: relative;
+  overflow: hidden;
 }
 
 .container {
@@ -508,8 +510,10 @@ details[open] summary svg {
 }
 
 .book-cover {
-  width: 320px;
-  height: 480px;
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  aspect-ratio: 2 / 3;
   border-radius: 8px 16px 16px 8px;
   box-shadow: 20px 20px 40px rgba(0, 0, 0, 0.5), -5px 0 10px rgba(255, 255, 255, 0.1);
   border: 1px solid var(--border);
